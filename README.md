@@ -1,70 +1,76 @@
-# Getting Started with Create React App
+# 🎬 Prime Flix
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Um projeto Front-end construído com ReactJS (via Create React App), que consome a API do TMDB (The Movie Database) para listar os filmes em cartaz e permitir que o usuário gerencie sua própria lista de filmes favoritos.
 
-## Available Scripts
+## 🚀 Funcionalidades
 
-In the project directory, you can run:
+- **Home:** Lista de filmes atualmente em cartaz nos cinemas.
+- **Detalhes do Filme:** Página dedicada a exibir informações como sinopse, avaliação e imagem de capa do filme, com opção para acessar o trailer no YouTube.
+- **Favoritos:** Os usuários podem salvar filmes na sua lista de favoritos. Esses dados são salvos localmente utilizando o `localStorage` do navegador.
+- **Notificações:** Feedback visual imediato para o usuário (ex: "Filme salvo com sucesso!") utilizando a biblioteca `react-toastify`.
+- **Rotas e Navegação:** Navegação suave e sem recarregamento da página graças ao `react-router-dom`.
+- **Tratamento de Erros:** Página 404 customizada para rotas inexistentes.
 
-### `npm start`
+## 🛠️ Tecnologias Utilizadas
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Este projeto foi desenvolvido com as seguintes tecnologias:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **[ReactJS](https://reactjs.org/)** (v19)
+- **[React Router DOM](https://reactrouter.com/)** (v7) - Para gerenciamento de rotas (SPA).
+- **[Axios](https://axios-http.com/)** - Para realizar as requisições HTTP à API externa.
+- **[React Toastify](https://fkhadra.github.io/react-toastify/)** - Para exibição de alertas elegantes e dinâmicos.
+- **CSS3** - Estilização customizada e responsiva.
+- **[TMDB API](https://developer.themoviedb.org/docs)** - API utilizada para buscar os dados dos filmes.
 
-### `npm test`
+## ⚙️ Como executar o projeto
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Pré-requisitos
 
-### `npm run build`
+Antes de começar, você vai precisar ter instalado em sua máquina as seguintes ferramentas:
+- [Git](https://git-scm.com)
+- [Node.js](https://nodejs.org/en/)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Rodando a Aplicação
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/GuGu494/prime-flix.git
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. Acesse a pasta do projeto no terminal/cmd:
+   ```bash
+   cd prime-flix
+   ```
 
-### `npm run eject`
+3. Instale as dependências:
+   ```bash
+   npm install
+   ```
+   *Ou se preferir usar o yarn:*
+   ```bash
+   yarn install
+   ```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+4. Execute a aplicação em modo de desenvolvimento:
+   ```bash
+   npm start
+   ```
+   *Ou usando yarn:*
+   ```bash
+   yarn start
+   ```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+5. O servidor iniciará na porta `3000`. Acesse `http://localhost:3000` no seu navegador.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📦 Estrutura do Projeto
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Abaixo uma visão geral da organização das pastas dentro de `src`:
 
-## Learn More
+- `components/`: Componentes reutilizáveis da interface, como o `Header`.
+- `pages/`: Páginas da aplicação (`Home`, `Filme`, `Favoritos`, `Erro`).
+- `services/`: Configuração do `axios` e comunicação com a API externa.
+- `routes.js`: Configuração de todas as rotas da aplicação.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📝 Licença
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Este projeto é de código aberto e possui propósitos educacionais/portfólio.
